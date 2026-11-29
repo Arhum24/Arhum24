@@ -21,7 +21,7 @@ I like building things from the ground up.
 
 ## Writing
 
-I publish articles on LinkedIn. [Read them on my LinkedIn profile](https://www.linkedin.com/in/YOUR-HANDLE/).
+I share posts and articles inspired by my thoughts and experiences. [Read them on my LinkedIn profile](https://www.linkedin.com/in/arhum-bashir-88a9b7156/).
 
 ## Off the clock
 
